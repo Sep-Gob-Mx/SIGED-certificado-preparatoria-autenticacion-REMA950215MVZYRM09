@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-REMA950215MVZYRM09
+REMA950215MVZYRM09
